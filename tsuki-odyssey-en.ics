@@ -1,0 +1,732 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tsuki Event Reminders//English//EN
+CALSCALE:GREGORIAN
+X-WR-CALDESC:Annual event reminders at 00:00 UTC, based on the Wiki schedu
+ le checked on 2026-12-07. Dates may change; check the in-game countdown. I
+ ncludes a separate birthday reminder, whose time is not a confirmed event 
+ start.
+X-WR-CALNAME:Tsuki's Odyssey
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+SUMMARY:Jester Week - final-day shopping
+DTSTART:20270415T000000Z
+DTEND:20270415T001500Z
+DTSTAMP:20261102T201318Z
+UID:44746365-247a-5d80-a266-ef622a778c76
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 04-16 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Jester_Week
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Jester_Week
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jester Week - final-day shopping
+TRIGGER:PT0S
+UID:c485c266-6955-55bd-92fe-03047ae0efa4
+X-WR-ALARMUID:c485c266-6955-55bd-92fe-03047ae0efa4
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marine Matters - starts
+DTSTART:20270605T000000Z
+DTEND:20270605T001500Z
+DTSTAMP:20261102T201318Z
+UID:f78c05d9-c23a-55a4-8ac0-e781c2e70fcf
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 06-20 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Marine_Matters
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Marine_Matters
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marine Matters - starts
+TRIGGER:PT0S
+UID:d9730e93-4836-5230-af27-e18698d40fdc
+X-WR-ALARMUID:d9730e93-4836-5230-af27-e18698d40fdc
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cowboy Carnival - starts
+DTSTART:20270912T000000Z
+DTEND:20270912T001500Z
+DTSTAMP:20261102T201318Z
+UID:e26afd16-4747-5e72-8ac9-c9cd869ca3a4
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 09-30 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Cowboy_Carnival
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Cowboy_Carnival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cowboy Carnival - starts
+TRIGGER:PT0S
+UID:ae08d2f8-6244-5f66-a612-3a07ab6667ab
+X-WR-ALARMUID:ae08d2f8-6244-5f66-a612-3a07ab6667ab
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jester Week - starts
+DTSTART:20270401T000000Z
+DTEND:20270401T001500Z
+DTSTAMP:20261102T201318Z
+UID:01f81828-cfe3-55fb-9897-88937bb55c94
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 04-16 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Jester_Week
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Jester_Week
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jester Week - starts
+TRIGGER:PT0S
+UID:3383e4f8-4ebb-5696-aed5-d0fc07e825da
+X-WR-ALARMUID:3383e4f8-4ebb-5696-aed5-d0fc07e825da
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cowboy Carnival - final-day shopping
+DTSTART:20270929T000000Z
+DTEND:20270929T001500Z
+DTSTAMP:20261102T201318Z
+UID:f38704e3-b802-5a0f-ab68-5b63c2510627
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 09-30 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Cowboy_Carn
+ ival
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Cowboy_Carnival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cowboy Carnival - final-day shopping
+TRIGGER:PT0S
+UID:58103200-2109-512f-b013-f3274f8f7f77
+X-WR-ALARMUID:58103200-2109-512f-b013-f3274f8f7f77
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunar New Year - starts
+DTSTART:20270111T000000Z
+DTEND:20270111T001500Z
+DTSTAMP:20261102T201318Z
+UID:cb1e5263-10cc-5501-92de-32d728d2de03
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 01-25 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Lunar_New_Year
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Lunar_New_Year
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunar New Year - starts
+TRIGGER:PT0S
+UID:de5b1d8f-238b-5db6-92d3-8278ad06bd4f
+X-WR-ALARMUID:de5b1d8f-238b-5db6-92d3-8278ad06bd4f
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Egg Month - starts
+DTSTART:20270501T000000Z
+DTEND:20270501T001500Z
+DTSTAMP:20261102T201318Z
+UID:d3b4afd1-fd05-5ee6-b4d2-27534e292448
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 05-21 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Egg_Month
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Egg_Month
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Egg Month - starts
+TRIGGER:PT0S
+UID:0fb26af2-7c28-5532-86ae-d7ca59679005
+X-WR-ALARMUID:0fb26af2-7c28-5532-86ae-d7ca59679005
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Valentine's Day - starts
+DTSTART:20270207T000000Z
+DTEND:20270207T001500Z
+DTSTAMP:20261102T201318Z
+UID:ad567a84-298e-5372-ab57-f3217370fdb7
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 02-21 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Valentine%27s_Day
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Valentine%27s_Day
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Valentine's Day - starts
+TRIGGER:PT0S
+UID:14f19a1f-19ad-5e9e-be20-bd4db6c72ff4
+X-WR-ALARMUID:14f19a1f-19ad-5e9e-be20-bd4db6c72ff4
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Halloween - final-day shopping
+DTSTART:20271031T000000Z
+DTEND:20271031T001500Z
+DTSTAMP:20261102T201318Z
+UID:60fc150e-d884-5bc4-99f6-0632822c97a3
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 11-01 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Halloween
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Halloween
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Halloween - final-day shopping
+TRIGGER:PT0S
+UID:5ccfee77-e2b5-5ad4-ab14-d285879e9059
+X-WR-ALARMUID:5ccfee77-e2b5-5ad4-ab14-d285879e9059
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fate's Folly - starts
+DTSTART:20270305T000000Z
+DTEND:20270305T001500Z
+DTSTAMP:20261102T201318Z
+UID:2e5b8345-2c53-56a0-bb2d-f37af21bba27
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 03-19 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Fate%27s_Folly
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Fate%27s_Folly
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fate's Folly - starts
+TRIGGER:PT0S
+UID:ec47fd8b-b1bd-5d70-93c8-71de6e4b5ab3
+X-WR-ALARMUID:ec47fd8b-b1bd-5d70-93c8-71de6e4b5ab3
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Valentine's Day - final-day shopping
+DTSTART:20270220T000000Z
+DTEND:20270220T001500Z
+DTSTAMP:20261102T201318Z
+UID:0001beb6-b9a6-5a2a-8c2b-07dc8c518d98
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 02-21 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Valentine%2
+ 7s_Day
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Valentine%27s_Day
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Valentine's Day - final-day shopping
+TRIGGER:PT0S
+UID:7ac13203-2bed-5126-8a32-509fa040ec0f
+X-WR-ALARMUID:7ac13203-2bed-5126-8a32-509fa040ec0f
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Summer Festival - starts
+DTSTART:20270810T000000Z
+DTEND:20270810T001500Z
+DTSTAMP:20261102T201318Z
+UID:892d881b-fd99-5c98-8684-45608caa0755
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 08-28 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Summer_Festival
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Summer_Festival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Summer Festival - starts
+TRIGGER:PT0S
+UID:3c343a5d-d31d-5575-a395-921619964209
+X-WR-ALARMUID:3c343a5d-d31d-5575-a395-921619964209
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas - final-day shopping
+DTSTART:20261228T000000Z
+DTEND:20261228T001500Z
+DTSTAMP:20261102T201318Z
+UID:f9ede867-2176-5684-92a5-004639767f72
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 12-29 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Christmas
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Christmas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas - final-day shopping
+TRIGGER:PT0S
+UID:3c116580-a143-521c-abad-f55e5accab43
+X-WR-ALARMUID:3c116580-a143-521c-abad-f55e5accab43
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Great Forage - starts
+DTSTART:20261115T000000Z
+DTEND:20261115T001500Z
+DTSTAMP:20261102T201318Z
+UID:58544cb7-29ff-5d13-8f44-7c4382ca6d8e
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 11-30 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/The_Great_Forage
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/The_Great_Forage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Great Forage - starts
+TRIGGER:PT0S
+UID:93d8059a-4252-5254-be63-d4cfbb6577a2
+X-WR-ALARMUID:93d8059a-4252-5254-be63-d4cfbb6577a2
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunar New Year - final-day shopping
+DTSTART:20270124T000000Z
+DTEND:20270124T001500Z
+DTSTAMP:20261102T201318Z
+UID:6968541a-67fe-53da-9b7f-81b4868f6cfd
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 01-25 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Lunar_New_Y
+ ear
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Lunar_New_Year
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunar New Year - final-day shopping
+TRIGGER:PT0S
+UID:a4a41a3a-68df-5312-b147-4eea43b12993
+X-WR-ALARMUID:a4a41a3a-68df-5312-b147-4eea43b12993
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Summer Festival - final-day shopping
+DTSTART:20270827T000000Z
+DTEND:20270827T001500Z
+DTSTAMP:20261102T201318Z
+UID:eb501d70-6679-5b78-937b-6eca3257cca2
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 08-28 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Summer_Fest
+ ival
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Summer_Festival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Summer Festival - final-day shopping
+TRIGGER:PT0S
+UID:014f5904-8c5b-55fa-9048-387fe1554f28
+X-WR-ALARMUID:014f5904-8c5b-55fa-9048-387fe1554f28
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jungle Jamboree - final-day shopping
+DTSTART:20270724T000000Z
+DTEND:20270724T001500Z
+DTSTAMP:20261102T201318Z
+UID:7e373781-9f31-56d6-9632-958b75393ae6
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 07-25 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Jungle_Jamb
+ oree
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Jungle_Jamboree
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jungle Jamboree - final-day shopping
+TRIGGER:PT0S
+UID:30bdab9b-d339-55a3-9458-4de6e1a5388d
+X-WR-ALARMUID:30bdab9b-d339-55a3-9458-4de6e1a5388d
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Egg Month - final-day shopping
+DTSTART:20270520T000000Z
+DTEND:20270520T001500Z
+DTSTAMP:20261102T201318Z
+UID:a467e037-0031-5001-8561-2e491f3ced85
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 05-21 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Egg_Month
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Egg_Month
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Egg Month - final-day shopping
+TRIGGER:PT0S
+UID:b34c458b-07bc-58db-bdc5-4a12fa5dab43
+X-WR-ALARMUID:b34c458b-07bc-58db-bdc5-4a12fa5dab43
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Halloween - starts
+DTSTART:20271016T000000Z
+DTEND:20271016T001500Z
+DTSTAMP:20261102T201318Z
+UID:d01e6b1e-99f7-5d35-a4fd-9af434a37eee
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 11-01 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Halloween
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Halloween
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Halloween - starts
+TRIGGER:PT0S
+UID:ec9e9d1b-3acb-58da-a15b-939556db4eb8
+X-WR-ALARMUID:ec9e9d1b-3acb-58da-a15b-939556db4eb8
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marine Matters - final-day shopping
+DTSTART:20270619T000000Z
+DTEND:20270619T001500Z
+DTSTAMP:20261102T201318Z
+UID:22d85445-7231-5c9a-adeb-c19e0ec41251
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 06-20 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Marine_Matt
+ ers
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Marine_Matters
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marine Matters - final-day shopping
+TRIGGER:PT0S
+UID:88f06cd7-e367-5121-8394-269c08fdb949
+X-WR-ALARMUID:88f06cd7-e367-5121-8394-269c08fdb949
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jungle Jamboree - starts
+DTSTART:20270705T000000Z
+DTEND:20270705T001500Z
+DTSTAMP:20261102T201318Z
+UID:56fde457-92a7-522a-8223-d1d18db29ea6
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 07-25 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Jungle_Jamboree
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Jungle_Jamboree
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jungle Jamboree - starts
+TRIGGER:PT0S
+UID:5eb9e700-f575-5894-9bdc-c520054266d0
+X-WR-ALARMUID:5eb9e700-f575-5894-9bdc-c520054266d0
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas - starts
+DTSTART:20261213T000000Z
+DTEND:20261213T001500Z
+DTSTAMP:20261102T201318Z
+UID:27dba88d-e9ca-58cb-8cf9-ae5543a21972
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:The event starts at 00:00 UTC. Check the in-game calendar for 
+ daily item unlocks. Ends on 12-29 at 00:00 UTC.\nRepeats annually using th
+ e Wiki schedule checked on 2026-12-07. Dates may change\; check the in-gam
+ e countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Christmas
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Christmas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas - starts
+TRIGGER:PT0S
+UID:3361dcb4-3c59-5590-99aa-6fd4abae1590
+X-WR-ALARMUID:3361dcb4-3c59-5590-99aa-6fd4abae1590
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Great Forage - final-day shopping
+DTSTART:20261129T000000Z
+DTEND:20261129T001500Z
+DTSTAMP:20261102T201318Z
+UID:161f1925-1d40-5f47-8491-f09cf97a51cc
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 11-30 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/The_Great_F
+ orage
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/The_Great_Forage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Great Forage - final-day shopping
+TRIGGER:PT0S
+UID:aece3081-47c3-50b1-95de-3f5d4e1cbb3a
+X-WR-ALARMUID:aece3081-47c3-50b1-95de-3f5d4e1cbb3a
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fate's Folly - final-day shopping
+DTSTART:20270318T000000Z
+DTEND:20270318T001500Z
+DTSTAMP:20261102T201318Z
+UID:3b866313-4966-5c84-b8e0-ff2b0c5288a6
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Final 24 hours: limited-time event-calendar items unlock again
+  in shop rotations. Ends tomorrow\, 03-19 at 00:00 UTC.\nThis reminder is 
+ set at 00:00 UTC\, 24 hours before the Wiki end time.\nRepeats annually us
+ ing the Wiki schedule checked on 2026-12-07. Dates may change\; check the 
+ in-game countdown.\nSource: https://tsukisodyssey.wiki.gg/wiki/Fate%27s_Fo
+ lly
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Fate%27s_Folly
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fate's Folly - final-day shopping
+TRIGGER:PT0S
+UID:3bc1f138-6585-597c-af89-19a09ac3bb5a
+X-WR-ALARMUID:3bc1f138-6585-597c-af89-19a09ac3bb5a
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tsuki's Birthday
+DTSTART:20261111T000000Z
+DTEND:20261111T001500Z
+DTSTAMP:20261102T201318Z
+UID:ea7abc8b-bbed-54d4-a747-84af62e33a56
+SEQUENCE:0
+RRULE:FREQ=YEARLY
+DESCRIPTION:Birthday event on November 11. Open the game for the birthday 
+ scene and Parsnap.\nReminder chosen for 00:00 UTC\; the Wiki does not spec
+ ify the event's start time or time zone.\nRepeats annually using the Wiki 
+ schedule checked on 2026-12-07. Dates may change\; check the in-game count
+ down.\nSource: https://tsukisodyssey.wiki.gg/wiki/Tsuki%27s_Birthday
+LAST-MODIFIED:20261207T000000Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL;VALUE=URI:https://tsukisodyssey.wiki.gg/wiki/Tsuki%27s_Birthday
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tsuki's Birthday
+TRIGGER:PT0S
+UID:a13b7b98-623d-51be-be7b-adadcc61a619
+X-WR-ALARMUID:a13b7b98-623d-51be-be7b-adadcc61a619
+END:VALARM
+BEGIN:VALARM
+ACTION:NONE
+TRIGGER;VALUE=DATE-TIME:19760401T005545Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
