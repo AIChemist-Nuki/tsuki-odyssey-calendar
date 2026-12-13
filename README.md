@@ -1,14 +1,52 @@
-# Tsuki's Odyssey
+<p align="center">
+  <a href="https://aichemist-nuki.github.io/tsuki-odyssey-calendar/"><img src="./calendar.svg" width="104" alt="A little rabbit peeking over a calendar"></a>
+</p>
 
-Annual event reminders based on the [Tsuki's Odyssey Wiki](https://tsukisodyssey.wiki.gg/wiki/Events).
+<h1 align="center">Tsuki’s Odyssey Event Calendar</h1>
 
-Choose one language:
+<p align="center">
+  A little nudge to visit Mushroom Village when an event starts<br>
+  and one last reminder to shop before it ends.
+</p>
 
-- [月兔漫游](https://raw.githubusercontent.com/AIChemist-Nuki/tsuki-odyssey-calendar/main/tsuki-odyssey-zh.ics)
-- [Tsuki's Odyssey](https://raw.githubusercontent.com/AIChemist-Nuki/tsuki-odyssey-calendar/main/tsuki-odyssey-en.ics)
+<p align="center">
+  <strong><a href="https://aichemist-nuki.github.io/tsuki-odyssey-calendar/?lang=en">Subscribe in English ↗</a></strong>
+  &nbsp; · &nbsp;
+  <strong><a href="https://aichemist-nuki.github.io/tsuki-odyssey-calendar/?lang=zh">订阅中文日历 ↗</a></strong>
+</p>
 
-Each calendar contains 25 yearly reminders: the opening and final shopping day of 12 seasonal events, plus Tsuki's birthday. Reminders are at 00:00 UTC, displayed in your local time zone. Final shopping reminders are 24 hours before each event ends.
+## A year in the village
 
-Copy the calendar link into your calendar app's subscription field. In Apple Calendar on Mac, use **File → New Calendar Subscription**, uncheck **Alerts** under **Remove**, and leave **Ignore alerts** off. For Google Calendar, use the desktop website's **Other calendars → From URL**; for Outlook, use **Add calendar → Subscribe from web**.
+Missed a day of the Christmas event? On **December 28**, you’ll get a reminder while you still have **24 hours** to pick up the items you missed.
 
-Dates repeat every year. Updates use the same subscription addresses.
+The calendar covers [12 seasonal events](https://tsukisodyssey.wiki.gg/wiki/Events) with two reminders each, plus **Tsuki’s birthday on November 11**. All 25 repeat every year at **00:00 UTC**. That’s 9 AM in Tokyo and 8 AM in Beijing. The [subscription page](https://aichemist-nuki.github.io/tsuki-odyssey-calendar/) shows the next two in your local time.
+
+## Set up reminders
+
+Choose one language above, then follow the steps for your calendar.
+
+| Calendar | How to subscribe |
+| --- | --- |
+| iPhone or iPad | Tap **Apple Calendar → Subscribe**. Keep **Event Alerts** on. |
+| Mac | Click **Apple Calendar** and allow Safari to open Calendar. Choose **iCloud** to sync across devices. Under **Remove**, uncheck **Alerts**. Leave **Ignore alerts** off. |
+| Google Calendar | On a computer, click **Google Calendar**. Paste the copied link and add the calendar. In **Settings**, select the calendar and set **Event notifications → Add notification** to **0 minutes**. |
+| Outlook | Click **Copy subscription link**. In Outlook on the web, choose **Add calendar → Subscribe from web** and paste the link. |
+
+<details>
+<summary>Need the direct calendar URL?</summary>
+
+Copy one address into your app’s calendar subscription field. On a Mac, use **File → New Calendar Subscription**.
+
+**English**
+
+```text
+https://raw.githubusercontent.com/AIChemist-Nuki/tsuki-odyssey-calendar/main/tsuki-odyssey-en.ics
+```
+
+**中文**
+
+```text
+https://raw.githubusercontent.com/AIChemist-Nuki/tsuki-odyssey-calendar/main/tsuki-odyssey-zh.ics
+```
+
+</details>

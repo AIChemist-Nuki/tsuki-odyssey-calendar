@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <title>A rabbit peeking over a leaf-green calendar</title>
+  <g stroke="#294938" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fff9e9" d="M34 57q-3-13 8-22C24 3 47-10 54 29q6-2 12 0C73-10 96 3 78 35q11 9 8 22Z"/>
+    <path stroke="#ecac92" d="m44 16 4 11m28-11-4 11"/>
+    <path d="M50 43v2m20-2v2m-12 2q2 3 4 0"/>
+    <path stroke="#ecac92" d="M42 48h2m32 0h2"/>
+    <rect x="13" y="56" width="94" height="56" rx="10" fill="#d7e9cf"/>
+    <rect x="13" y="53" width="94" height="54" rx="10" fill="#fff9e9"/>
+    <path fill="#507656" d="M23 53h74a10 10 0 0 1 10 10v8H13v-8a10 10 0 0 1 10-10Z"/>
+    <rect x="30" y="48" width="13" height="13" rx="6.5" fill="#fff9e9"/>
+    <rect x="77" y="48" width="13" height="13" rx="6.5" fill="#fff9e9"/>
+    <path d="M30 82h3m9 0h3m30 0h3m9 0h3M30 94h3m9 0h3m9 0h3m9 0h3m9 0h3" stroke="#8da889" stroke-width="5"/>
+    <path fill="#f4a15c" stroke="#b96331" stroke-width="2" d="M54 81c3-5 7-1 7 1 1-3 6-5 7-1 2 4-4 7-7 9-3-2-9-5-7-9Z"/>
+  </g>
+</svg>
