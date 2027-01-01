@@ -15,6 +15,10 @@
   <strong><a href="https://aichemist-nuki.github.io/tsuki-odyssey-calendar/?lang=zh">订阅中文日历 ↗</a></strong>
 </p>
 
+<p align="center">
+  <a href="./README.zh.md">简体中文</a>
+</p>
+
 ---
 
 [12 seasonal events](https://tsukisodyssey.wiki.gg/wiki/Events) (opening day + final 24-hour shopping) and **Tsuki’s birthday** on November 11. All 25 repeat every year at **00:00 UTC** (9 AM Tokyo / 8 AM Beijing).
