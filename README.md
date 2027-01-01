@@ -5,8 +5,8 @@
 <h1 align="center">Tsuki’s Odyssey Event Calendar</h1>
 
 <p align="center">
-  A little nudge to visit Mushroom Village when an event starts<br>
-  and one last reminder to shop before it ends.
+  A gentle nudge when Mushroom Village events start,<br>
+  and one last reminder to shop before they end.
 </p>
 
 <p align="center">
@@ -15,38 +15,34 @@
   <strong><a href="https://aichemist-nuki.github.io/tsuki-odyssey-calendar/?lang=zh">订阅中文日历 ↗</a></strong>
 </p>
 
-## A year in the village
+---
 
-Missed a day of the Christmas event? On **December 28**, you’ll get a reminder while you still have **24 hours** to pick up the items you missed.
+[12 seasonal events](https://tsukisodyssey.wiki.gg/wiki/Events) (opening day + final 24-hour shopping) and **Tsuki’s birthday** on November 11. All 25 repeat every year at **00:00 UTC** (9 AM Tokyo / 8 AM Beijing).
 
-The calendar covers [12 seasonal events](https://tsukisodyssey.wiki.gg/wiki/Events) with two reminders each, plus **Tsuki’s birthday on November 11**. All 25 repeat every year at **00:00 UTC**. That’s 9 AM in Tokyo and 8 AM in Beijing. The [subscription page](https://aichemist-nuki.github.io/tsuki-odyssey-calendar/) shows the next two in your local time.
-
-## Set up reminders
-
-Choose one language above, then follow the steps for your calendar.
-
-| Calendar | How to subscribe |
+| Calendar | Setup |
 | --- | --- |
-| iPhone or iPad | Tap **Apple Calendar → Subscribe**. Keep **Event Alerts** on. |
-| Mac | Click **Apple Calendar** and allow Safari to open Calendar. Choose **iCloud** to sync across devices. Under **Remove**, uncheck **Alerts**. Leave **Ignore alerts** off. |
-| Google Calendar | On a computer, click **Google Calendar**. Paste the copied link and add the calendar. In **Settings**, select the calendar and set **Event notifications → Add notification** to **0 minutes**. |
-| Outlook | Click **Copy subscription link**. In Outlook on the web, choose **Add calendar → Subscribe from web** and paste the link. |
+| iPhone / iPad | Tap **Apple Calendar → Subscribe**. Keep **Event Alerts** on. |
+| Mac | Click **Apple Calendar → Subscribe**. Choose **iCloud**, uncheck **Alerts** under **Remove**, leave **Ignore alerts** off. |
+| Google Calendar | On a computer, click **Google Calendar** and paste the copied link. In **Settings → Event notifications**, add a **0-minute** alert. |
+| Outlook | Click **Copy link**. In Outlook on the web, choose **Add calendar → Subscribe from web** and paste. |
 
 <details>
-<summary>Need the direct calendar URL?</summary>
-
-Copy one address into your app’s calendar subscription field. On a Mac, use **File → New Calendar Subscription**.
-
-**English**
+<summary>Direct calendar URLs</summary>
 
 ```text
-https://raw.githubusercontent.com/AIChemist-Nuki/tsuki-odyssey-calendar/main/tsuki-odyssey-en.ics
+https://aichemist-nuki.github.io/tsuki-odyssey-calendar/tsuki-odyssey-en.ics
+https://aichemist-nuki.github.io/tsuki-odyssey-calendar/tsuki-odyssey-zh.ics
 ```
 
-**中文**
+</details>
 
-```text
-https://raw.githubusercontent.com/AIChemist-Nuki/tsuki-odyssey-calendar/main/tsuki-odyssey-zh.ics
+<details>
+<summary>Updating event dates</summary>
+
+Edit [`scripts/build-ics.mjs`](./scripts/build-ics.mjs) and run:
+
+```sh
+node scripts/build-ics.mjs && node --test scripts/test.mjs
 ```
 
 </details>
